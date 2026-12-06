@@ -190,7 +190,7 @@
     <p><strong>Accordario Ukulele</strong> (also referred to as <strong>Accordario</strong>) is an offline ukulele chords reference, tuner, and metronome app. Your privacy is fully respected: the app does not require registration, does not display advertisements, does not use analytics or tracking SDKs, and does not collect, sell, or share personal data.</p>
 
     <h2>2. Data Collection &amp; Local Storage</h2>
-    <p>Accordario does <strong>not</strong> transmit any personal information to the developer or third-party servers. All core features work offline on your device.</p>
+    <p>Accordario does <strong>not</strong> collect personal information and has no user accounts. All features work offline on your device. The only network request made by the app itself is the one-time Pro activation described in section 4.</p>
     <p>Preferences such as selected theme, app language, note naming system, left-handed mode, favorite chords, custom tuning, A4 calibration (432/440/442 Hz), and metronome settings (BPM, time signature, subdivisions, and vibration) are stored exclusively in local storage on your device and are never uploaded externally.</p>
 
     <h2>3. Microphone Permission (<code>RECORD_AUDIO</code>)</h2>
@@ -201,10 +201,11 @@
 
     <h2>4. In-App Purchases (Google Play Billing)</h2>
     <p>Accordario offers a single one-time optional purchase (<strong>Accordario Ukulele Pro</strong>, product ID <code>accordario_ukulele_pro</code>) processed exclusively through <strong>Google Play Billing</strong>. Payment details, billing information, and purchase history are handled directly by Google LLC in accordance with Google's Privacy Policy. The app only receives purchase verification status from Google Play to unlock Pro features.</p>
+    <p><strong>Pro activation:</strong> after the purchase, the app sends the purchase token issued by Google Play and a <strong>Google Play Integrity</strong> verdict to the developer's verification service, hosted on Google Firebase (Google Cloud, EU region). The service only checks with Google that the purchase is valid and that the app is the genuine version from Google Play, then returns the Pro content, which is stored encrypted on your device. This happens once (or again after reinstalling the app). No name, email address or advertising identifier is sent; the service keeps no data apart from technical logs (which may include the IP address) retained for up to 30 days for security purposes.</p>
 
     <h2>5. Other App Permissions</h2>
     <ul>
-      <li><code>INTERNET</code>: Used solely by the Google Play Billing service to process or restore the Accordario Ukulele Pro purchase. The app itself makes no external network connections.</li>
+      <li><code>INTERNET</code>: Used by Google Play Billing to process or restore the Pro purchase and, only for the one-time Pro activation, to contact the verification service described in section 4. The app makes no other network connections.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: Used to manage local audio playback and focus while playing chords, reference tones, or metronome clicks.</li>
       <li><code>VIBRATE</code>: Used for subtle haptic feedback when a string is detected in tune and for optional vibration on beat 1 of the metronome.</li>
     </ul>
@@ -226,7 +227,7 @@
     <p><strong>Accordario Ukulele</strong> (indicata anche come <strong>Accordario</strong>) è un'app offline di accordi, accordatore e metronomo per ukulele. La tua privacy è pienamente rispettata: l'app non richiede registrazione, non contiene pubblicità, non utilizza strumenti di analisi o tracciamento e non raccoglie, vende né condivide dati personali.</p>
 
     <h2>2. Raccolta dati e archiviazione locale</h2>
-    <p>Accordario <strong>non</strong> trasmette alcuna informazione personale allo sviluppatore né a server esterni. Tutte le funzionalità principali operano offline sul dispositivo.</p>
+    <p>Accordario <strong>non</strong> raccoglie informazioni personali e non prevede account. Tutte le funzionalità operano offline sul dispositivo. L'unica connessione di rete effettuata dall'app è l'attivazione una tantum di Pro descritta nella sezione 4.</p>
     <p>Le preferenze dell'utente (tema scelto, lingua dell'app, notazione delle note, modalità mancino, accordi preferiti, accordatura personalizzata, calibrazione A4 a 432/440/442 Hz e impostazioni del metronomo come BPM, tempo, suddivisioni e vibrazione) vengono salvate esclusivamente nella memoria locale del dispositivo e non vengono mai inviate all'esterno.</p>
 
     <h2>3. Permesso Microfono (<code>RECORD_AUDIO</code>)</h2>
@@ -237,10 +238,11 @@
 
     <h2>4. Acquisti In-App (Google Play Billing)</h2>
     <p>Accordario offre un unico acquisto opzionale una-tantum (<strong>Accordario Ukulele Pro</strong>, ID prodotto <code>accordario_ukulele_pro</code>) gestito esclusivamente tramite <strong>Google Play Billing</strong>. I dati di pagamento e la fatturazione sono trattati direttamente da Google LLC secondo la Privacy Policy di Google. L'app riceve da Google Play soltanto lo stato di verifica della licenza per sbloccare le funzioni Pro.</p>
+    <p><strong>Attivazione di Pro:</strong> dopo l'acquisto, l'app invia il token d'acquisto rilasciato da Google Play e un verdetto <strong>Google Play Integrity</strong> al servizio di verifica dello sviluppatore, ospitato su Google Firebase (Google Cloud, regione UE). Il servizio verifica con Google soltanto che l'acquisto sia valido e che l'app sia la versione originale di Google Play, poi restituisce i contenuti Pro, che vengono salvati cifrati sul dispositivo. Avviene una sola volta (o di nuovo dopo una reinstallazione). Non vengono inviati nome, email o identificativi pubblicitari; il servizio non conserva dati, a parte i log tecnici (che possono contenere l'indirizzo IP) mantenuti fino a 30 giorni per motivi di sicurezza.</p>
 
     <h2>5. Altri permessi utilizzati</h2>
     <ul>
-      <li><code>INTERNET</code>: utilizzato esclusivamente dal servizio Google Play Billing per completare o ripristinare l'acquisto Pro. L'app non effettua altre connessioni di rete.</li>
+      <li><code>INTERNET</code>: utilizzato da Google Play Billing per completare o ripristinare l'acquisto Pro e, solo per l'attivazione una tantum di Pro, per contattare il servizio di verifica descritto nella sezione 4. L'app non effettua altre connessioni di rete.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: utilizzato per la gestione dell'audio e del focus audio durante la riproduzione degli accordi, delle note di riferimento o dei battiti del metronomo.</li>
       <li><code>VIBRATE</code>: utilizzato per un breve feedback aptico quando una corda risulta intonata e per la vibrazione opzionale sul 1° battito del metronomo.</li>
     </ul>
@@ -262,7 +264,7 @@
     <p><strong>Accordario Ukulele</strong> (también conocida como <strong>Accordario</strong>) es una aplicación sin conexión de acordes, afinador y metrónomo para ukelele. Respetamos plenamente tu privacidad: la app no requiere registro, no muestra anuncios, no utiliza SDK de análisis ni seguimiento y no recopila, vende ni comparte datos personales.</p>
 
     <h2>2. Recopilación de datos y almacenamiento local</h2>
-    <p>Accordario <strong>no</strong> transmite ninguna información personal al desarrollador ni a servidores de terceros. Todas las funciones principales funcionan sin conexión en tu dispositivo.</p>
+    <p>Accordario <strong>no</strong> recopila información personal ni requiere cuentas de usuario. Todas las funciones operan sin conexión en tu dispositivo. La única conexión de red que realiza la app es la activación única de Pro descrita en la sección 4.</p>
     <p>Las preferencias (tema elegido, idioma de la app, nomenclatura de notas, modo zurdo, acordes favoritos, afinación personalizada, calibración A4 de 432/440/442 Hz y ajustes del metrónomo como BPM, compás, subdivisiones y vibración) se guardan únicamente en el almacenamiento local del dispositivo y nunca se envían al exterior.</p>
 
     <h2>3. Permiso de micrófono (<code>RECORD_AUDIO</code>)</h2>
@@ -273,10 +275,11 @@
 
     <h2>4. Compras integradas (Google Play Billing)</h2>
     <p>Accordario ofrece una única compra opcional de pago único (<strong>Accordario Ukulele Pro</strong>, ID de producto <code>accordario_ukulele_pro</code>) procesada exclusivamente mediante <strong>Google Play Billing</strong>. Los datos de pago y facturación son gestionados directamente por Google LLC conforme a la Política de Privacidad de Google. La app solo recibe el estado de verificación de la compra para desbloquear las funciones Pro.</p>
+    <p><strong>Activación de Pro:</strong> tras la compra, la app envía el token de compra emitido por Google Play y un veredicto de <strong>Google Play Integrity</strong> al servicio de verificación del desarrollador, alojado en Google Firebase (Google Cloud, región UE). El servicio solo comprueba con Google que la compra es válida y que la app es la versión original de Google Play, y después devuelve el contenido Pro, que se guarda cifrado en tu dispositivo. Ocurre una sola vez (o de nuevo tras reinstalar la app). No se envía nombre, correo electrónico ni identificador publicitario; el servicio no conserva datos, salvo registros técnicos (que pueden incluir la dirección IP) guardados hasta 30 días por motivos de seguridad.</p>
 
     <h2>5. Otros permisos utilizados</h2>
     <ul>
-      <li><code>INTERNET</code>: utilizado únicamente por el servicio Google Play Billing para procesar o restaurar la compra Pro. La app no realiza otras conexiones de red.</li>
+      <li><code>INTERNET</code>: utilizado por Google Play Billing para procesar o restaurar la compra Pro y, solo para la activación única de Pro, para contactar con el servicio de verificación descrito en la sección 4. La app no realiza otras conexiones de red.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: utilizado para gestionar la reproducción de audio y el foco de audio al reproducir acordes, notas de referencia o pulsos del metrónomo.</li>
       <li><code>VIBRATE</code>: utilizado para ofrecer una ligera vibración cuando una cuerda está afinada y para la vibración opcional en el 1.er tiempo del metrónomo.</li>
     </ul>
@@ -298,7 +301,7 @@
     <p><strong>Accordario Ukulele</strong> (également appelée <strong>Accordario</strong>) est une application hors ligne d'accords, d'accordeur et de métronome pour ukulélé. Votre vie privée est pleinement respectée : l'application ne nécessite aucune inscription, n'affiche aucune publicité, n'utilise aucun outil d'analyse ou de suivi et ne collecte, ne vend ni ne partage aucune donnée personnelle.</p>
 
     <h2>2. Collecte de données et stockage local</h2>
-    <p>Accordario ne transmet <strong>aucune</strong> information personnelle au développeur ni à des serveurs tiers. Toutes les fonctionnalités principales fonctionnent hors ligne sur votre appareil.</p>
+    <p>Accordario ne collecte <strong>aucune</strong> information personnelle et ne nécessite aucun compte. Toutes les fonctionnalités fonctionnent hors ligne sur votre appareil. La seule connexion réseau effectuée par l'application est l'activation unique de Pro décrite à la section 4.</p>
     <p>Vos préférences (thème, langue de l'application, notation des notes, mode gaucher, accords favoris, accordage personnalisé, calibrage A4 à 432/440/442 Hz et réglages du métronome tels que BPM, mesure, subdivisions et vibration) sont enregistrées uniquement dans le stockage local de votre appareil et ne sont jamais envoyées vers l'extérieur.</p>
 
     <h2>3. Autorisation du microphone (<code>RECORD_AUDIO</code>)</h2>
@@ -309,10 +312,11 @@
 
     <h2>4. Achats intégrés (Google Play Billing)</h2>
     <p>Accordario propose un unique achat optionnel sans abonnement (<strong>Accordario Ukulele Pro</strong>, ID produit <code>accordario_ukulele_pro</code>) traité exclusivement via <strong>Google Play Billing</strong>. Les informations de paiement et de facturation sont gérées directement par Google LLC conformément à la politique de confidentialité de Google. L'application reçoit uniquement le statut de vérification de la licence pour débloquer les fonctions Pro.</p>
+    <p><strong>Activation de Pro :</strong> après l'achat, l'application envoie le jeton d'achat émis par Google Play et un verdict <strong>Google Play Integrity</strong> au service de vérification du développeur, hébergé sur Google Firebase (Google Cloud, région UE). Le service vérifie uniquement auprès de Google que l'achat est valide et que l'application est la version authentique de Google Play, puis renvoie le contenu Pro, enregistré de façon chiffrée sur votre appareil. Cela se produit une seule fois (ou à nouveau après une réinstallation). Aucun nom, adresse e-mail ni identifiant publicitaire n'est envoyé ; le service ne conserve aucune donnée, hormis des journaux techniques (pouvant contenir l'adresse IP) gardés jusqu'à 30 jours pour des raisons de sécurité.</p>
 
     <h2>5. Autres autorisations utilisées</h2>
     <ul>
-      <li><code>INTERNET</code> : utilisé uniquement par le service Google Play Billing pour traiter ou restaurer l'achat Pro. L'application n'effectue aucune autre connexion réseau.</li>
+      <li><code>INTERNET</code> : utilisé par Google Play Billing pour traiter ou restaurer l'achat Pro et, uniquement pour l'activation unique de Pro, pour contacter le service de vérification décrit à la section 4. L'application n'effectue aucune autre connexion réseau.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code> : utilisé pour gérer la lecture audio et le focus audio lors de l'écoute des accords, des notes de référence ou des clics du métronome.</li>
       <li><code>VIBRATE</code> : utilisé pour un bref retour haptique lorsqu'une corde est accordée et pour la vibration optionnelle sur le 1er temps du métronome.</li>
     </ul>
@@ -334,7 +338,7 @@
     <p><strong>Accordario Ukulele</strong> (também chamado de <strong>Accordario</strong>) é um aplicativo offline de acordes, afinador e metrônomo para ukulele. Sua privacidade é totalmente respeitada: o app não exige cadastro, não exibe anúncios, não utiliza SDKs de análise ou rastreamento e não coleta, vende nem compartilha dados pessoais.</p>
 
     <h2>2. Coleta de dados e armazenamento local</h2>
-    <p>O Accordario <strong>não</strong> transmite nenhuma informação pessoal ao desenvolvedor nem a servidores de terceiros. Todos os recursos principais funcionam offline no seu dispositivo.</p>
+    <p>O Accordario <strong>não</strong> coleta informações pessoais nem exige contas de usuário. Todas as funções operam offline no seu dispositivo. A única conexão de rede feita pelo app é a ativação única do Pro descrita na seção 4.</p>
     <p>Suas preferências (tema escolhido, idioma do app, notação das notas, modo canhoto, acordes favoritos, afinação personalizada, calibração A4 em 432/440/442 Hz e configurações do metrônomo como BPM, compasso, subdivisões e vibração) ficam armazenadas exclusivamente no armazenamento local do dispositivo e nunca são enviadas externamente.</p>
 
     <h2>3. Permissão de microfone (<code>RECORD_AUDIO</code>)</h2>
@@ -345,10 +349,11 @@
 
     <h2>4. Compras no aplicativo (Google Play Billing)</h2>
     <p>O Accordario oferece uma única compra opcional de pagamento único (<strong>Accordario Ukulele Pro</strong>, ID do produto <code>accordario_ukulele_pro</code>) processada exclusivamente pelo <strong>Google Play Billing</strong>. Dados de pagamento e cobrança são tratados diretamente pela Google LLC de acordo com a Política de Privacidade do Google. O app recebe apenas o status de verificação da compra para liberar os recursos Pro.</p>
+    <p><strong>Ativação do Pro:</strong> após a compra, o app envia o token de compra emitido pelo Google Play e um veredito do <strong>Google Play Integrity</strong> ao serviço de verificação do desenvolvedor, hospedado no Google Firebase (Google Cloud, região UE). O serviço apenas confirma com o Google que a compra é válida e que o app é a versão original do Google Play e, em seguida, devolve o conteúdo Pro, que é salvo criptografado no seu dispositivo. Isso acontece uma única vez (ou novamente após reinstalar o app). Não são enviados nome, e-mail nem identificador de publicidade; o serviço não guarda dados, exceto registros técnicos (que podem incluir o endereço IP) mantidos por até 30 dias por motivos de segurança.</p>
 
     <h2>5. Outras permissões utilizadas</h2>
     <ul>
-      <li><code>INTERNET</code>: usada exclusivamente pelo serviço Google Play Billing para processar ou restaurar a compra Pro. O app não faz outras conexões de rede.</li>
+      <li><code>INTERNET</code>: usado pelo Google Play Billing para processar ou restaurar a compra Pro e, apenas para a ativação única do Pro, para contatar o serviço de verificação descrito na seção 4. O app não faz outras conexões de rede.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: usada para gerenciar a reprodução e o foco de áudio ao tocar acordes, notas de referência ou cliques do metrônomo.</li>
       <li><code>VIBRATE</code>: usada para fornecer uma vibração sutil quando a corda está afinada e para a vibração opcional no 1º tempo do metrônomo.</li>
     </ul>
@@ -370,7 +375,7 @@
     <p><strong>Accordario Ukulele</strong> (auch <strong>Accordario</strong> genannt) ist eine Offline-App mit Ukulele-Akkorden, Stimmgerät und Metronom. Deine Privatsphäre wird vollständig respektiert: Die App erfordert keine Registrierung, zeigt keine Werbung, verwendet keine Analyse- oder Tracking-SDKs und erfasst, verkauft oder teilt keine personenbezogenen Daten.</p>
 
     <h2>2. Datenerfassung &amp; lokale Speicherung</h2>
-    <p>Accordario überträgt <strong>keine</strong> personenbezogenen Daten an den Entwickler oder Server Dritter. Alle Hauptfunktionen arbeiten offline auf deinem Gerät.</p>
+    <p>Accordario erhebt <strong>keine</strong> personenbezogenen Daten und benötigt kein Benutzerkonto. Alle Funktionen arbeiten offline auf deinem Gerät. Die einzige Netzwerkverbindung der App ist die einmalige Pro-Aktivierung, die in Abschnitt 4 beschrieben ist.</p>
     <p>Einstellungen wie Design, App-Sprache, Notenbezeichnung, Linkshänder-Modus, Favoriten, eigene Stimmungen, A4-Kalibrierung (432/440/442 Hz) sowie Metronom-Einstellungen (BPM, Taktart, Unterteilungen und Vibration) werden ausschließlich lokal auf deinem Gerät gespeichert und niemals nach außen gesendet.</p>
 
     <h2>3. Mikrofonberechtigung (<code>RECORD_AUDIO</code>)</h2>
@@ -381,10 +386,11 @@
 
     <h2>4. In-App-Käufe (Google Play Billing)</h2>
     <p>Accordario bietet einen einmaligen optionalen Kauf (<strong>Accordario Ukulele Pro</strong>, Produkt-ID <code>accordario_ukulele_pro</code>), der ausschließlich über <strong>Google Play Billing</strong> abgewickelt wird. Zahlungs- und Abrechnungsdaten werden direkt von Google LLC gemäß den Datenschutzbestimmungen von Google verarbeitet. Die App erhält lediglich den Verifizierungsstatus des Kaufs, um die Pro-Funktionen freizuschalten.</p>
+    <p><strong>Pro-Aktivierung:</strong> Nach dem Kauf sendet die App das von Google Play ausgestellte Kauf-Token und ein <strong>Google Play Integrity</strong>-Ergebnis an den Prüfdienst des Entwicklers, der auf Google Firebase (Google Cloud, Region EU) betrieben wird. Der Dienst prüft bei Google nur, ob der Kauf gültig ist und ob es sich um die originale App aus Google Play handelt, und liefert dann die Pro-Inhalte, die verschlüsselt auf deinem Gerät gespeichert werden. Das geschieht nur einmal (oder erneut nach einer Neuinstallation). Es werden weder Name noch E-Mail-Adresse oder Werbe-ID übertragen; der Dienst speichert keine Daten außer technischen Protokollen (die die IP-Adresse enthalten können), die aus Sicherheitsgründen bis zu 30 Tage aufbewahrt werden.</p>
 
     <h2>5. Weitere Berechtigungen</h2>
     <ul>
-      <li><code>INTERNET</code>: Wird ausschließlich vom Google Play Billing-Dienst verwendet, um den Pro-Kauf abzuschließen oder wiederherzustellen. Die App baut selbst keine Netzwerkverbindungen auf.</li>
+      <li><code>INTERNET</code>: Wird von Google Play Billing verwendet, um den Pro-Kauf abzuwickeln oder wiederherzustellen, und nur für die einmalige Pro-Aktivierung, um den in Abschnitt 4 beschriebenen Prüfdienst zu kontaktieren. Die App stellt keine weiteren Netzwerkverbindungen her.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: Dient der Steuerung von Audiowiedergabe und Audiofokus beim Abspielen von Akkorden, Referenztönen oder Metronom-Klicks.</li>
       <li><code>VIBRATE</code>: Wird für ein dezentes haptisches Feedback verwendet, sobald eine Saite richtig gestimmt ist, sowie für die optionale Vibration auf Schlag 1 des Metronoms.</li>
     </ul>
@@ -406,7 +412,7 @@
     <p><strong>Accordario Ukulele</strong>（以下 <strong>Accordario</strong>）は、オフラインで動作するウクレレコード辞典・チューナー・メトロノームアプリです。ユーザーのプライバシーを最大限に尊重し、アカウント登録は不要、広告は一切表示せず、解析・トラッキング用 SDK も使用していません。個人データの収集・販売・共有は一切行いません。</p>
 
     <h2>2. データの収集とローカル保存</h2>
-    <p>Accordario は、開発者や第三者のサーバーへ個人情報を送信することはありません。すべての主要機能はお使いの端末内でオフライン動作します。</p>
+    <p>Accordario は個人情報を<strong>収集せず</strong>、アカウント登録も不要です。すべての機能は端末上でオフライン動作します。アプリ自体が行う通信は、セクション 4 で説明する Pro の一度きりの有効化のみです。</p>
     <p>テーマ設定、アプリ言語、音名表記、左利きモード、お気に入りコード、カスタムチューニング、基準ピッチ A4（432/440/442 Hz）、メトロノーム設定（BPM・拍子・細分化・バイブレーション）などの設定情報は、端末内のローカルストレージにのみ保存され、外部に送信されることはありません。</p>
 
     <h2>3. マイク権限（<code>RECORD_AUDIO</code>）</h2>
@@ -417,10 +423,11 @@
 
     <h2>4. アプリ内課金（Google Play Billing）</h2>
     <p>Accordario では、1回限りの任意購入（<strong>Accordario Ukulele Pro</strong>、商品 ID：<code>accordario_ukulele_pro</code>）を提供しており、決済はすべて <strong>Google Play Billing</strong> を通じて処理されます。お支払い情報および請求情報は Google LLC のプライバシーポリシーに基づき Google が直接管理します。アプリは Pro 機能を解除するために Google Play から購入確認ステータスのみを受け取ります。</p>
+    <p><strong>Pro の有効化:</strong> 購入後、アプリは Google Play が発行した購入トークンと <strong>Google Play Integrity</strong> の判定結果を、Google Firebase（Google Cloud、EU リージョン）上で動作する開発者の確認サービスに送信します。このサービスは購入が有効であることと、アプリが Google Play の正規版であることを Google に確認するだけで、その後 Pro コンテンツを返します。コンテンツは端末に暗号化して保存されます。この処理は一度だけ（またはアプリの再インストール後に再度）行われます。名前、メールアドレス、広告 ID は送信されません。セキュリティ上の理由で最大 30 日間保存される技術ログ（IP アドレスを含む場合があります）を除き、サービスはデータを保持しません。</p>
 
     <h2>5. その他の権限</h2>
     <ul>
-      <li><code>INTERNET</code>：Accordario Ukulele Pro の購入処理または復元を行うため、Google Play Billing サービスのみが使用します。アプリ独自で外部通信を行うことはありません。</li>
+      <li><code>INTERNET</code>：Google Play Billing が Pro の購入処理・復元に使用するほか、Pro の一度きりの有効化の際にのみ、セクション 4 の確認サービスへの接続に使用します。アプリはそれ以外の通信を行いません。</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>：コード音・基準音・メトロノームのクリック音の再生時にローカルの音声再生とオーディオフォーカスを管理するために使用します。</li>
       <li><code>VIBRATE</code>：弦の音が合ったときの軽い触覚フィードバックおよびメトロノーム1拍目の任意のバイブレーション通知に使用します。</li>
     </ul>
@@ -442,7 +449,7 @@
     <p><strong>Accordario Ukulele</strong>（以下简称 <strong>Accordario</strong>）是一款离线尤克里里和弦参考、调音器与节拍器应用。我们充分尊重您的隐私：本应用无需注册账号，不显示任何广告，不使用统计分析或追踪 SDK，也不会收集、出售或分享任何个人数据。</p>
 
     <h2>2. 数据收集与本地存储</h2>
-    <p>Accordario <strong>不会</strong>向开发者或任何第三方服务器传输个人信息。所有核心功能均在您的设备上完全离线运行。</p>
+    <p>Accordario <strong>不</strong>收集任何个人信息，也无需注册账号。所有功能均可在设备上离线使用。应用自身唯一的网络连接是第 4 节所述的一次性 Pro 激活。</p>
     <p>您的偏好设置（所选主题、应用语言、音名显示体系、左手模式、收藏的和弦、自定义调弦、A4 基准音校准 432/440/442 Hz 以及节拍器设置如 BPM、拍号、细分与震动）仅保存在设备本地存储中，绝不会上传到外部。</p>
 
     <h2>3. 麦克风权限（<code>RECORD_AUDIO</code>）</h2>
@@ -453,10 +460,11 @@
 
     <h2>4. 应用内购买（Google Play Billing）</h2>
     <p>Accordario 提供一次性的可选买断项目（<strong>Accordario Ukulele Pro</strong>，商品 ID：<code>accordario_ukulele_pro</code>），完全通过 <strong>Google Play Billing</strong> 处理。付款详情、账单信息和购买记录由 Google LLC 根据 Google 隐私政策直接处理。本应用仅从 Google Play 获取购买验证状态以解锁 Pro 功能。</p>
+    <p><strong>Pro 激活：</strong>购买后，应用会将 Google Play 签发的购买令牌和 <strong>Google Play Integrity</strong> 判定结果发送到开发者的验证服务（托管于 Google Firebase，Google Cloud 欧盟区域）。该服务仅向 Google 核实购买有效且应用为 Google Play 正版，然后返回 Pro 内容，内容会加密保存在您的设备上。此过程只进行一次（重新安装应用后会再次进行）。不会发送姓名、电子邮件或广告标识符；除出于安全目的保留最多 30 天的技术日志（可能包含 IP 地址）外，该服务不保存任何数据。</p>
 
     <h2>5. 其他应用权限</h2>
     <ul>
-      <li><code>INTERNET</code>：仅由 Google Play Billing 服务用于处理或恢复 Accordario Ukulele Pro 购买。应用本身不发起任何外部网络连接。</li>
+      <li><code>INTERNET</code>：由 Google Play Billing 用于处理或恢复 Pro 购买，并仅在一次性 Pro 激活时用于连接第 4 节所述的验证服务。应用不会进行其他网络连接。</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>：用于在播放和弦、基准音或节拍器节拍声时管理本地音频输出与音频焦点。</li>
       <li><code>VIBRATE</code>：用于在检测到琴弦调准时提供轻微触觉反馈，以及用于节拍器第一拍的可选震动提示。</li>
     </ul>
@@ -478,7 +486,7 @@
     <p><strong>Accordario Ukulele</strong> (также <strong>Accordario</strong>) — это офлайн-приложение с аккордами, тюнером и метрономом для укулеле. Мы полностью уважаем вашу конфиденциальность: приложение не требует регистрации, не содержит рекламы, не использует SDK аналитики или отслеживания и не собирает, не продаёт и не передаёт персональные данные.</p>
 
     <h2>2. Сбор данных и локальное хранение</h2>
-    <p>Accordario <strong>не</strong> передаёт никакую личную информацию разработчику или сторонним серверам. Все основные функции работают локально на устройстве без интернета.</p>
+    <p>Accordario <strong>не</strong> собирает персональные данные и не требует учётной записи. Все функции работают офлайн на вашем устройстве. Единственное сетевое соединение самого приложения — однократная активация Pro, описанная в разделе 4.</p>
     <p>Пользовательские настройки (выбранная тема, язык приложения, система обозначения нот, режим для левшей, избранные аккорды, пользовательский строй, калибровка A4 432/440/442 Гц и параметры метронома: BPM, размер, доли и вибрация) сохраняются исключительно в локальной памяти устройства и никогда не отправляются вовне.</p>
 
     <h2>3. Доступ к микрофону (<code>RECORD_AUDIO</code>)</h2>
@@ -489,10 +497,11 @@
 
     <h2>4. Покупки в приложении (Google Play Billing)</h2>
     <p>Accordario предлагает единственную необязательную разовую покупку (<strong>Accordario Ukulele Pro</strong>, идентификатор товара <code>accordario_ukulele_pro</code>), которая обрабатывается исключительно через <strong>Google Play Billing</strong>. Платёжные и расчётные данные обрабатываются напрямую компанией Google LLC в соответствии с Политикой конфиденциальности Google. Приложение получает от Google Play только статус проверки лицензии для разблокировки функций Pro.</p>
+    <p><strong>Активация Pro:</strong> после покупки приложение отправляет токен покупки, выданный Google Play, и вердикт <strong>Google Play Integrity</strong> в службу проверки разработчика, размещённую в Google Firebase (Google Cloud, регион ЕС). Служба лишь проверяет у Google, что покупка действительна и что приложение — оригинальная версия из Google Play, после чего возвращает Pro-контент, который сохраняется на устройстве в зашифрованном виде. Это происходит один раз (или повторно после переустановки приложения). Имя, адрес электронной почты и рекламный идентификатор не передаются; служба не хранит данные, кроме технических журналов (могут содержать IP-адрес), которые хранятся до 30 дней в целях безопасности.</p>
 
     <h2>5. Другие разрешения</h2>
     <ul>
-      <li><code>INTERNET</code>: используется исключительно сервисом Google Play Billing для оформления или восстановления покупки Pro. Само приложение не устанавливает сетевых соединений.</li>
+      <li><code>INTERNET</code>: используется Google Play Billing для оформления или восстановления покупки Pro и, только при однократной активации Pro, для связи со службой проверки, описанной в разделе 4. Других сетевых соединений приложение не выполняет.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: используется для управления воспроизведением звука и аудиофокусом при прослушивании аккордов, эталонных нот или ударов метронома.</li>
       <li><code>VIBRATE</code>: используется для лёгкой тактильной отдачи, когда струна настроена точно, а также для опциональной вибрации на первой доле метронома.</li>
     </ul>
@@ -514,7 +523,7 @@
     <p><strong>Accordario Ukulele</strong> (juga disebut <strong>Accordario</strong>) adalah aplikasi referensi akor, tuner, dan metronom ukulele yang bekerja secara offline. Privasi Anda dihormati sepenuhnya: aplikasi ini tidak memerlukan pendaftaran, tidak menampilkan iklan, tidak menggunakan SDK analitik atau pelacakan, serta tidak mengumpulkan, menjual, atau membagikan data pribadi.</p>
 
     <h2>2. Pengumpulan Data &amp; Penyimpanan Lokal</h2>
-    <p>Accordario <strong>tidak</strong> mengirimkan informasi pribadi apa pun kepada pengembang atau server pihak ketiga. Semua fitur utama bekerja secara offline di perangkat Anda.</p>
+    <p>Accordario <strong>tidak</strong> mengumpulkan informasi pribadi dan tidak memerlukan akun. Semua fitur berjalan offline di perangkat Anda. Satu-satunya koneksi jaringan yang dilakukan aplikasi adalah aktivasi Pro satu kali yang dijelaskan di bagian 4.</p>
     <p>Preferensi seperti tema yang dipilih, bahasa aplikasi, sistem penamaan nada, mode kidal, daftar akor favorit, penyeteman kustom, kalibrasi A4 (432/440/442 Hz), dan pengaturan metronom (BPM, birama, subdivisi, serta getaran) disimpan secara eksklusif di penyimpanan lokal perangkat dan tidak pernah dikirim ke luar.</p>
 
     <h2>3. Izin Mikrofon (<code>RECORD_AUDIO</code>)</h2>
@@ -525,10 +534,11 @@
 
     <h2>4. Pembelian Dalam Aplikasi (Google Play Billing)</h2>
     <p>Accordario menawarkan satu pembelian opsional sekali bayar (<strong>Accordario Ukulele Pro</strong>, ID produk <code>accordario_ukulele_pro</code>) yang diproses secara eksklusif melalui <strong>Google Play Billing</strong>. Detail pembayaran, penagihan, dan riwayat pembelian ditangani langsung oleh Google LLC sesuai Kebijakan Privasi Google. Aplikasi hanya menerima status verifikasi pembelian dari Google Play untuk membuka fitur Pro.</p>
+    <p><strong>Aktivasi Pro:</strong> setelah pembelian, aplikasi mengirim token pembelian yang diterbitkan Google Play dan hasil <strong>Google Play Integrity</strong> ke layanan verifikasi pengembang yang dihosting di Google Firebase (Google Cloud, wilayah UE). Layanan ini hanya memastikan ke Google bahwa pembelian valid dan aplikasi adalah versi asli dari Google Play, lalu mengirimkan konten Pro yang disimpan terenkripsi di perangkat Anda. Proses ini terjadi satu kali (atau lagi setelah aplikasi dipasang ulang). Tidak ada nama, email, atau ID iklan yang dikirim; layanan tidak menyimpan data selain log teknis (yang dapat berisi alamat IP) yang disimpan hingga 30 hari demi keamanan.</p>
 
     <h2>5. Izin Lainnya</h2>
     <ul>
-      <li><code>INTERNET</code>: digunakan semata-mata oleh layanan Google Play Billing untuk memproses atau memulihkan pembelian Accordario Ukulele Pro. Aplikasi tidak melakukan koneksi jaringan eksternal lainnya.</li>
+      <li><code>INTERNET</code>: digunakan oleh Google Play Billing untuk memproses atau memulihkan pembelian Pro dan, hanya untuk aktivasi Pro satu kali, untuk menghubungi layanan verifikasi yang dijelaskan di bagian 4. Aplikasi tidak melakukan koneksi jaringan lain.</li>
       <li><code>MODIFY_AUDIO_SETTINGS</code>: digunakan untuk mengelola pemutaran audio lokal dan fokus audio saat memainkan akor, nada referensi, atau ketukan metronom.</li>
       <li><code>VIBRATE</code>: digunakan untuk umpan balik getar halus saat senar terdeteksi sudah selaras serta getaran opsional pada ketukan pertama metronom.</li>
     </ul>
